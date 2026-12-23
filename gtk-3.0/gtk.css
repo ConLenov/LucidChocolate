@@ -1780,6 +1780,23 @@ PanelApplet button:hover,
   background-image: linear-gradient(to bottom, alpha(white, 0.14), alpha(white, 0.04));
 }
 
+.mate-panel-menu-bar menu,
+PanelToplevel menu,
+PanelApplet menu,
+#PanelPlug menu,
+.mate-panel-menu-bar .popup,
+PanelToplevel .popup {
+    background-color: @theme_bg_color;
+    color: #ffffff;
+    border: 1px solid #444444;
+}
+
+.mate-panel-menu-bar menu,
+PanelToplevel menu {
+    background-color: @theme_bg_color;
+    color: @theme_fg_color;
+}
+
 .mate-panel-menu-bar button:checked,
 .mate-panel-menu-bar button:active,
 PanelApplet button:checked,
@@ -2521,3 +2538,19 @@ window.background > box.vertical > box.vertical > box.vertical > grid > button,
 }
 
 .calc-button-panel menubutton > button { margin: 0; }
+
+/* Reset Cairo surface size error attributes */
+.mate-panel-menu-bar menu,
+PanelToplevel menu,
+PanelApplet menu,
+window.popup,
+window.popup decoration,
+menu {
+    box-shadow: none;
+    margin: 0px;
+    border-image: none;
+    background-image: none;
+    background-color: #2b2b2b;
+    color: #ffffff;
+    border: 1px solid #444444;
+}
